@@ -267,6 +267,8 @@ plugins:
     enabled: true
     options:
       noindexSlugs: [feedback, no-page, tags/index]
+      siteName: Cambridge Maths Notes # search-engine metadata only; nothing visible changes
+      alternateNames: [MathsNotes, Cambridge Mathematical Tripos Notes]
     order: 1 # must run before content-index (sitemap)
   - source: github:quartz-community/encrypted-pages
     enabled: true

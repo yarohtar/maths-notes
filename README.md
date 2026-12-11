@@ -1,3 +1,9 @@
+# Cambridge Maths Notes
+
+Source of https://maths.iammerlin.fyi, built with Quartz v5.
+The Quartz code is MIT-licensed (`LICENSE.txt`); the notes in `content/` are **not**:
+they are all rights reserved, with no AI training or text and data mining allowed. See [`CONTENT-LICENSE.md`](CONTENT-LICENSE.md).
+
 # Quartz v5
 
 > “[One] who works with the door open gets all kinds of interruptions, but [they] also occasionally gets clues as to what the world is and what might be important.” — Richard Hamming
