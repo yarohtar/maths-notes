@@ -75,7 +75,7 @@
   },
   "devDependencies": {
     "@quartz-community/types": "github:quartz-community/types",
-    "@quartz-community/utils": "github:quartz-community/utils",
+    "@quartz-community/utils": "github:quartz-community/utils#e09d8b0bbccb46073b23c00affaf3e40a2c3b0c4",
     "@types/hast": "^3.0.5",
     "@types/node": "^26.1.2",
     "@types/pretty-time": "^1.1.5",

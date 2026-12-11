@@ -4,6 +4,9 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    ignore:
+      # pinned: later commits of this git dependency ship without dist/, which breaks the build
+      - dependency-name: "@quartz-community/utils"
     groups:
       production-dependencies:
         applies-to: "version-updates"
