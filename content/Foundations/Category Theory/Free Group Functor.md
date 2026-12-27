@@ -1,5 +1,8 @@
+---
+publish: true
+---
 For any set $A$, there is a [[Group]] $FA$ (namely the [[Free Group]])
-which contains (a copy of) $A$
+which contains (a copy of) $A$ 
 and each function $A\to G$ where $G$ is a group
 extends uniquely to a homomorphism $FA\to G$
 We can make this into a [[Functor]] $\mathrm{Set}\to \mathrm{Gp}$.

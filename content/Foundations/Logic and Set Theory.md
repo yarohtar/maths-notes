@@ -1,3 +1,6 @@
+---
+publish: true
+---
 András Zsák
 Books:
 PT Johnson: Logic and set theory

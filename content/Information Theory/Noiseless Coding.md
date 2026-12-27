@@ -1,3 +1,6 @@
+---
+publish: true
+---
 [[Code]]
 [[Kraft's inequality]]
 [[McMillan's Theorem]]

@@ -1,5 +1,7 @@
+---
+publish: true
+---
 # Part IB
-
 [[Polynomial Interpolation]]
 [[Orthogonal Polynomials]]
 [[Approximating Linear Functionals]]
@@ -10,9 +12,9 @@
 [[Numerical Linear Algebra]]
 
 # Part II
-
 Lecture slides on link:
-https://www.damtp.cam.ac.uk/research/afha/lectures/Part\_II\_NumAn/
+https://www.damtp.cam.ac.uk/research/afha/lectures/Part_II_NumAn/
+
 
 [[Poisson Equation]]
 [[Discrete Fourier Transform (Sequences)]]

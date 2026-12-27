@@ -1,3 +1,6 @@
+---
+publish: true
+---
 [[Ramsey's Theorem]]
 [[Finite Ramsey's Theorem]]
 [[The Canonical Ramsey's Theorem]]

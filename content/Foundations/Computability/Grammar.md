@@ -1,3 +1,6 @@
+---
+publish: true
+---
 $G=(\Sigma,V,S,P)$ is a grammar if $(\Sigma\cup V,P)$ is a [[Rewrite System|RWS]].
 $S\in V$ is the start symbol.
 
@@ -10,11 +13,8 @@ $L\subset \mathbb{W}$ is a formal language.
 [[Derivable Strings]]
 [[Variable-based Grammar]]
 [[Set of all Grammars]]
-
 ### Definition
-
 Two grammars are equivalent if they generate the same [[Formal Language]].
 
 ### Proposition
-
-Isomorphic grammars are equivalent.
+Isomorphic grammars are equivalent. 

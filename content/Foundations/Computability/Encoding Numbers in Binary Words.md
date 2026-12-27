@@ -1,10 +1,11 @@
+---
+publish: true
+---
 For a binary word $w\in \mathbb{B}$, define
-
 $$
 \#w=2^{\lvert w \rvert +b(w)-1}
 $$
-
-where $b(w)$ is the binary expansion of $w$.
+where $b(w)$ is the binary expansion of $w$. 
 
 [[Shortlex Order]]
 

@@ -1,3 +1,6 @@
+---
+publish: true
+---
 [[Schrodinger Equation]]
 [[Wave function]]
 [[Particle in Potential Well]]

@@ -1,3 +1,6 @@
+---
+publish: true
+---
 [[Axiom of Extensionality]]
 [[Axiom of Separation]]
 [[Empty-set axiom]]

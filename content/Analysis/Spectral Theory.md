@@ -1,3 +1,6 @@
+---
+publish: true
+---
 [[Invertible Linear Map]]
 [[Eigenvalue]]
 [[Spectrum]]

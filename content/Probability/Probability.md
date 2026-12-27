@@ -1,3 +1,6 @@
+---
+publish: true
+---
 [[Probability Space]]
 [[Independent]]
 [[Random Variable]]

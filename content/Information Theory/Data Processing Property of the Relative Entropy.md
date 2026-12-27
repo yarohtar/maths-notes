@@ -1,17 +1,16 @@
+---
+publish: true
+---
 Suppose $X\sim P_{X}$ and $Y\sim P_{Y}$ on $A$.
-Let $f:A\to B$ be an arbitrary function
+Let $f:A\to B$ be an arbitrary function 
 and let $P_{f(X)}$ and $P_{f(Y)}$ define the distributions of $f(X)$ and $f(Y)$.
 Then [[Relative Entropy]] satisfies
-
 $$
 D(P_{f(X)}||P_{f(Y)}) \leq D(P_{X}||P_{Y})
 $$
-
 ### Proof
-
 For each $y\in B$ let $A_{y}=\{ x\in A: f(x)=y \}$
-Then
-
+Then 
 $$
 \begin{align}
 D(P_{f(X)}||D_{f(Y)})  & = \sum_{y\in B} P_{f(X)} \log \frac{ P_{f(X)}(y) }{ P_{f(Y)}(y) }  \\
@@ -20,3 +19,4 @@ D(P_{f(X)}||D_{f(Y)})  & = \sum_{y\in B} P_{f(X)} \log \frac{ P_{f(X)}(y) }{ P_{
  & =D(P_{X}||P_{Y})
 \end{align}
 $$
+

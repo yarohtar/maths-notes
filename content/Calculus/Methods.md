@@ -1,3 +1,6 @@
+---
+publish: true
+---
 [[Fourier Series]]
 [[Sturm-Liouville Theory]]
 

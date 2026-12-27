@@ -1,3 +1,6 @@
+---
+publish: true
+---
 The [[Category]] of [[Topological Space]]s and [[Continuous]] maps between them
 denoted by $\mathrm{Top}$
 

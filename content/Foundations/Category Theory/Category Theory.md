@@ -1,3 +1,6 @@
+---
+publish: true
+---
 [[Category]]
 [[Natural Transformation]]
 [[Hom-Functor]]
@@ -25,3 +28,4 @@
 [[Diagram]]
 [[Limit]]
 [[Colimit]]
+

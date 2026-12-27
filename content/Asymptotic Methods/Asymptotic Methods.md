@@ -1,3 +1,6 @@
+---
+publish: true
+---
 [[Asymptotic Sequence]]
 [[Asymptotic Approximation]]
 [[Asymptotic Expansion]]

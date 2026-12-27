@@ -1,3 +1,6 @@
+---
+publish: true
+---
 [[Pointwise convergence of functions]]
 [[Converges Uniformly]]
 [[Uniform Cauchy]]

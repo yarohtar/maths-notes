@@ -1,3 +1,6 @@
+---
+publish: true
+---
 [[Cauchy-Riemann Equations]]
 [[Branch cuts]]
 [[Conformal mappings]]

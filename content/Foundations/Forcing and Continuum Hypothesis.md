@@ -1,3 +1,6 @@
+---
+publish: true
+---
 [[The Continuum Problem]]
 [[The Continuum Hypothesis]]
 [[General Continuum Hypothesis]]
@@ -23,3 +26,6 @@
 [[Consistency of Choice]]
 [[Technique of Inner Models]]
 [[Technique of Outer Models]]
+
+
+

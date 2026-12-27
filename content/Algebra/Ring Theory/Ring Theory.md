@@ -1,3 +1,6 @@
+---
+publish: true
+---
 [[Algebra/Ring Theory/Ring|Ring]]
 [[Ring Homomorphism]]
 [[Ideal]]

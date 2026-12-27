@@ -1,3 +1,6 @@
+---
+publish: true
+---
 [[Asymptotic Equipartition Property]]
 [[Relative Entropy]]
 [[Hypothesis Test]]
@@ -23,3 +26,5 @@
 [[Distribution Type]]
 [[Distribution Type Class]]
 [[Sanov's Theorem]]
+
+

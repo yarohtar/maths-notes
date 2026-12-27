@@ -1,67 +1,53 @@
+---
+publish: true
+---
 # Methods
-
 ## Poisson summation formula thingie
-
-$\sum_nf(x+n)=\sum_n\hat f(2\pi n)e^{2\pi i n x}$
-Derivation: note that both sides are 1-periodic so just calculate the Fourier series. Note that RHS immediately gives coefs $\hat f(2\pi n)$ while LHS will conveniently become a Fourier transform.
+$$\sum_nf(x+n)=\sum_n\hat f(2\pi n)e^{2\pi i n x}$$
+Derivation: note that both sides are 1-periodic so just calculate the Fourier series. Note that RHS immediately gives coefs $\hat f(2\pi n)$ while LHS will conveniently become a Fourier transform. 
 ($\sum_n\int_0^1$ goes to $\sum_n\int_n^{n+1}=\int_{-\infty}^\infty$ after substitution $y=x+n$)
-
 ## Characteristics
-
-$a(x,y){\partial u\over \partial x} + b(x,y){\partial u\over \partial y}=c(x,y,u)$
+$$a(x,y){\partial u\over \partial x} + b(x,y){\partial u\over \partial y}=c(x,y,u)$$
 with initial data along some curve $u(x(t),y(t))=h(t)$.
 For fixed $t$, find $A=(x(t),y(t))$, a point on initial curve. Also find $x_t(s)$ and $y_t(s)$ satisfying:
-${dx_t\over ds}=a(x_t,y_t)\quad\quad {dy_t\over ds}=b(x_t,y_t)$
+$${dx_t\over ds}=a(x_t,y_t)\quad\quad {dy_t\over ds}=b(x_t,y_t)$$
 with initial data $(x_t(0),y_t(0))=A$.
 Hence letting $z(s)=u(x_t(s),y_t(s))$ we find
-${dz\over ds}=c(x_t,y_t,u)$
+$${dz\over ds}=c(x_t,y_t,u)$$
 Now this gives $u$ in terms of $s$ and $t$. So find $s$ and $t$ in terms of $x$ and $y$ by inverting $x_t(s)$ and $y_t(s)$. Hence we got $u(x,y)$. yay.
-
 ## Classification of 2nd order PDEs
-
 For stuff of form:
-$a\partial_{xx}u+2b\partial_{xy}u+c\partial_{yy}u+(1st\ order)=...$ find characteristics in terms of $z=dy/dx$ s.t.
-$az^2+2bz+c=0$
+$a\partial_{xx}u+2b\partial_{xy}u+c\partial_{yy}u+(1st\ order)=...$ find characteristics in terms of $z=dy/dx$ s.t. 
+$$az^2+2bz+c=0$$
 Let $\xi(x,y)$ and $\eta(x,y)$ be coordinates along these characteristics, our equation will transform to $\partial_{\xi\eta}u+(1st\ order)=...$
 (note that we can't do much if theres only one sol...)
-
 ## Green's functions
-
 ### Heat equation
-
-$u_t-\kappa\nabla^2u=F(x,t)$
-$u(x,0)=f(x)$
+$$u_t-\kappa\nabla^2u=F(x,t)$$
+$$u(x,0)=f(x)$$
 We split the problem into two:
-
 1. $F=0$
 2. $f=0$
-   Then the solution is given by superposition.
-   First problem is easily solved by taking Fourier transform in $x\to \lambda$ and then using convolution theorem.
-   Second problem has the same approach:
-   $\hat u_t+\kappa|\lambda|^2\hat u=\hat F$
-   $\partial_t(\hat ue^{\kappa|\lambda|^2t})=e^{\kappa|\lambda|^2t}\hat F$
-   Hence, by $0$ initial conditions, we can obtain
-   $\hat u=\int_0^te^{-\kappa|\lambda|^2(t-s)}\hat F(\lambda,s)ds$
-   And now apply convolution theorem UNDER the integral (so the final sol has a double integral).
-
+Then the solution is given by superposition.
+First problem is easily solved by taking Fourier transform in $x\to \lambda$ and then using convolution theorem.
+Second problem has the same approach:
+$$\hat u_t+\kappa|\lambda|^2\hat u=\hat F$$
+$$\partial_t(\hat ue^{\kappa|\lambda|^2t})=e^{\kappa|\lambda|^2t}\hat F$$
+Hence, by $0$ initial conditions, we can obtain 
+$$\hat u=\int_0^te^{-\kappa|\lambda|^2(t-s)}\hat F(\lambda,s)ds$$
+And now apply convolution theorem UNDER the integral (so the final sol has a double integral).
 ### Laplace equation
-
 We can solve $\nabla^2u=F(x)$ on some domain $\Omega$ by finding the Green's function $\nabla^2G=\delta(x-y)$ for every $y\in \Omega$. With some trouble we get:
-$G(x;y)=\begin{cases}\log|x-y|&n=2\\|x-y|^{2-n}&n>2\end{cases}$
+$$G(x;y)=\begin{cases}\log|x-y|&n=2\\|x-y|^{2-n}&n>2\end{cases}$$
 up to some constants. Hence $u=\int_\Omega G(x;y)F(y)dy$
 If we further want $u=0$ on $\partial\Omega$ we first find $G_1$ for $y\in \Omega$, and then for each $y$ find $y'\not\in\Omega$ s.t. $G(x;y)=G_2(x;y')+G_1(x;y)=0$ on $\partial\Omega$. Think of this as placing charges s.t. the electrical potentials cancel out. Now $\nabla^2G=\nabla^2G_1+\nabla^2G_2=\delta(x-y)+\delta(x-y')=\delta(x-y)$ inside $\Omega$ because $\delta(x-y')$ is always zero because $y'\not\in\Omega$.
-
 ### Wave equation
-
-$\begin{cases}u_{tt}-c^2\nabla^2u=F(x,t)\\u(x,0)=f(x)\\ u_t(x,0)=g(x)\end{cases}$
+$$\begin{cases}u_{tt}-c^2\nabla^2u=F(x,t)\\u(x,0)=f(x)\\ u_t(x,0)=g(x)\end{cases}$$
 Solved very similar to Heat equation, by separating the problem into bits with 0 forcing and 0 initial data. The inverse Fourier is UGLY to compute generally ... but it involves some $H$ in 1 dimension or some $\delta$ in 3 dimensions.
-
 #### Wave on halfline
-
-$\begin{cases}v_{tt}-c^2v_{xx}=P(x,t)&x,t>0\\ v(0,t)=p(t)\\v(x,0)=q(t)\\ v_t(x,0)=r(t)\end{cases}$
+$$\begin{cases}v_{tt}-c^2v_{xx}=P(x,t)&x,t>0\\ v(0,t)=p(t)\\v(x,0)=q(t)\\ v_t(x,0)=r(t)\end{cases}$$
 Firstly, by appropriate substitution, transform this problem into
-
-$$$\begin{cases}u_{tt}-c^2u_{xx}=F(x,t)&x,t>0\
+$$\begin{cases}u_{tt}-c^2u_{xx}=F(x,t)&x,t>0\\
 u(0,t)=0\\u(x,0)=f(x)\\u_t(x,0)=g(x)\end{cases}$$
 Now consider the odd extensions $F_{odd}, f_{odd}, g_{odd}$ defined for $x\in R$. Because they are odd, they should cancel out at $x=0$ at give appropriate initial condition $u(0,t)=0$. Hence solve the wave on full line.
 
@@ -254,4 +240,3 @@ $R$ is Noetherian iff every ideal is finitely generated.
 If $R$ is Noetherian then $R[X]$ is Noetherian.
 ##### Proof
 Suppose $J$ is not finitely generated. Hence find a sequence of polynomials $f_n$ in $J$ s.t. $f_{n+1}$ is not generated by previous ones (also pick it s.t. it has the smallest possible degree). Take their leading coefficients. They are in $R$ so one of them will be generated by previous ones. Define $g=f_m-$stuff s.t. $g$ has a smaller degree than $f_m$ and is not generated by $f_k$ $k< m$. If we chose $f_n$ to be of smallest degree, this will be a contradiction.  
-$$$

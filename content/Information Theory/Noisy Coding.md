@@ -1,3 +1,6 @@
+---
+publish: true
+---
 [[Binary Code]]
 [[Error detecting]]
 [[Error correcting]]

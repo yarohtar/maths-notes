@@ -1,3 +1,6 @@
+---
+publish: true
+---
 paper 2025 same
 paper 2022 q1
 paper 2023 q1,2,3

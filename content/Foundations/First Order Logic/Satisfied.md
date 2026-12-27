@@ -1,3 +1,6 @@
+---
+publish: true
+---
 Let $L=L(\Omega,\Pi)$ be a [[First-Order Predicate Logic]] language.
 Let $A$ be an $L$-[[Foundations/First Order Logic/Structure|Structure]].
 Given a formula $p$ in the language $L$,

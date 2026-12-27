@@ -1,3 +1,6 @@
+---
+publish: true
+---
 Notes by David Skinner
 https://www.damtp.cam.ac.uk/user/dbs26/PQM.html
 

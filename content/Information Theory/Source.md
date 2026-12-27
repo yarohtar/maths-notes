@@ -1,3 +1,6 @@
+---
+publish: true
+---
 A source is a sequence of [[Random Variable]]s $X_{n}$.
 
 We usually work with [[Discrete Memoryless Source]]

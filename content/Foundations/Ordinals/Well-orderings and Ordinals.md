@@ -1,3 +1,6 @@
+---
+publish: true
+---
 [[Linear order]]
 [[Well-Ordered]]
 [[Disjoint Union of Well Ordered Sets]]

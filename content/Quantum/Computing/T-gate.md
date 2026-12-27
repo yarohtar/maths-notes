@@ -1,3 +1,6 @@
+---
+publish: true
+---
 $$
 T=\begin{pmatrix}
 1 & 0 \\

@@ -1,11 +1,12 @@
+---
+publish: true
+---
 Consider the "Fourier-type" integral
-
 $$
 F(x)=\int_{a}^{b}f(t)e^{ix\phi(t)}dt
 $$
-
 and we want the [[Asymptotic Approximation]] as $x\to \infty$.
-Note that this is different to [[Laplace integrals]]
+Note that this is different to [[Laplace integrals]] 
 because here the integrand oscillates like crazy instead of blowing up,
 leading to catastrophic cancellation
 

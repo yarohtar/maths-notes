@@ -1,3 +1,6 @@
+---
+publish: true
+---
 [[Euler-Lagrange]]
 [[Lagrange Multipliers for Functionals]]
 [[Principle of least action]]

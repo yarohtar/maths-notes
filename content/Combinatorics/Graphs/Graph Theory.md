@@ -1,3 +1,6 @@
+---
+publish: true
+---
 [[Simple Graph]]
 [[Directed Graph]]
 [[Tree]]

@@ -1,10 +1,12 @@
+---
+publish: true
+---
 A [[Binary Code]] $C\subseteq \mathbb{F}_{2}^{n}$ is linear if
-
 1. $0\in C$
 2. if $x,y\in C$ then $x+y\in C$
 
 [[Rank of a Linear Code]]
-A code of length $n$ and rank $k$ is called an $(n,k)$ code.
+A code of length $n$ and rank $k$ is called an $(n,k)$ code. 
 If a linear code has minimum distance $d$ then it is a $(n,k,d)$ code
 
 Say $C$ has a basis $v_{1},\dots,v_{k}$

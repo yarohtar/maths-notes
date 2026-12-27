@@ -1,3 +1,6 @@
+---
+publish: true
+---
 [[Category of Vector Spaces]]
 [[Dual Space|Dual Space]]
 Dual space construction is a [[Functor]] $\mathrm{Vect}_{K}^{op}\to \mathrm{Vect}_{K}$ (or [[Contravariant]] functor)

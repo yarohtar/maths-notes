@@ -2,8 +2,6 @@
 publish: true
 aliases:
   - Structure
-created: 2026-10-11T21:45:33.286Z
-modified: 2026-10-11T21:45:33.286Z
 ---
 
 Let $R$ be a [[Algebra/Ring Theory/Ring|Ring]] containing $\mathbb{Q}$.
@@ -17,7 +15,7 @@ A combinatorial structure is a [[Functor]] $F:\mathcal{B}\to \mathcal{B}_{R}$
 The map $w_{A}$ is called the weight function.
 We may write just $w$ when the context is clear.
 
-Often $w_{A}(a)=1$ for all $a\in A$.
+Often $w_{A}(a)=1$ for all $a\in A$. 
 When weight is not specified, we assume that this is the case.
 
 [[Unlabelled Structure]]

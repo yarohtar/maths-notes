@@ -1,1 +1,4 @@
+---
+publish: true
+---
 [[Classical Mechanics]]

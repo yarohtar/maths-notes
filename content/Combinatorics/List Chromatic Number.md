@@ -1,3 +1,6 @@
+---
+publish: true
+---
 Let $G=(V,E)$ be a [[Simple Graph|Graph]] and $k\in \mathbb{N}$.
 Suppose that for any sets $S_{v}$ such that $\lvert S_{v} \rvert=k$ for all $v\in V$
 we have that $G$ is $S$-[[List Colouring]].

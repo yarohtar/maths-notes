@@ -1,5 +1,8 @@
-Let $C$ be a $(n,r)$ [[Linear Code]] with [[Parity Check Matrix]] $H$
-Suppose we receive $x$
+---
+publish: true
+---
+Let $C$ be a $(n,r)$ [[Linear Code]] with [[Parity Check Matrix]] $H$ 
+Suppose we receive $x$ 
 We form the [[Syndrome]] $Hx$
 
 Suppose we know $C$ is $e$ [[Error correcting]]

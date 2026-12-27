@@ -1,3 +1,6 @@
+---
+publish: true
+---
 $$
 S=\begin{pmatrix}
 1 & 0 \\

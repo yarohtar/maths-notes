@@ -1,3 +1,6 @@
+---
+publish: true
+---
 [[Cryptosystem]]
 Suppose we have sequences in $\mathbb{F}_{2}$:
 plaintext: $p_{0},p_{1},\dots$

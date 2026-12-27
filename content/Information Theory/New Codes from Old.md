@@ -1,3 +1,6 @@
+---
+publish: true
+---
 [[Parity Extension]]
 [[Punctured code]]
 [[Shortened code]]

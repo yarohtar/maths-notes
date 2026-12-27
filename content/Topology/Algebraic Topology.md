@@ -1,5 +1,8 @@
+---
+publish: true
+---
 Lecture notes by Oscar Randal-Williams
-https://www.dpmms.cam.ac.uk/~or257/teaching/notes/at.pdf
+https://www.dpmms.cam.ac.uk/\~or257/teaching/notes/at.pdf
 
 A cts function will be called a map.
 

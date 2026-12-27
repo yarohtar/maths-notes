@@ -1,3 +1,6 @@
+---
+publish: true
+---
 [[Group]]
 [[Algebra/Group Theory/The isomorphism theorems|The isomorphism theorems]]
 [[Simple]]

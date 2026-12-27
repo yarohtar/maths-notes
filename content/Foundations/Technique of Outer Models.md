@@ -1,3 +1,6 @@
+---
+publish: true
+---
 [[Forcing Partial Order]]
 [[Filter Base]]
 [[Filter]]

@@ -2,8 +2,6 @@
 publish: true
 aliases:
   - First-Order Logic
-created: 2026-10-11T21:45:33.296Z
-modified: 2026-10-11T21:45:33.296Z
 ---
 
 [[Language]]

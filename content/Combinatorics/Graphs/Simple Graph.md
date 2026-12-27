@@ -2,8 +2,6 @@
 publish: true
 aliases:
   - Graph
-created: 2026-10-11T21:45:33.287Z
-modified: 2026-10-11T21:45:33.287Z
 ---
 
 A graph is an ordered pair $G=(V,E)$ of sets $V$ and $E$

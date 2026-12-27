@@ -1,13 +1,14 @@
+---
+publish: true
+---
 Let $K$ be a [[Field]].
-The transcendence degree of $K$
+The transcendence degree of $K$ 
 is the cardinality of the largest [[Algebraically Independent]] subset of $K$.
 
 ### Lemma
-
 Suppose $K$ and $L$ are [[Algebraically Closed Field]]s.
-Then $K\cong L$
-if and only if
-
+Then $K\cong L$ 
+if and only if 
 $$
 \begin{gather}
 \mathrm{tr deg}(K) = \mathrm{tr deg}(L) \\
@@ -15,11 +16,9 @@ $$
 \land\ \lvert K \rvert  = \lvert L \rvert 
 \end{gather}
 $$
-
 ### Lemma
-
-Let $K$ be an [[Algebraically Closed Field]]. Then
-
+Let $K$ be an [[Algebraically Closed Field]]. Then 
 $$
 \lvert K \rvert = \aleph_{0} + \mathrm{tr deg}(K)
 $$
+
